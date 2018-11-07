@@ -1,0 +1,5 @@
+= Back-end Development Concepts =
+
+* http://devdocs.magento.com/guides/v2.0/architecture/archi_perspectives/components/modules/mod_and_areas.html
+* Service Contracts Introduction: https://alankent.me/2014/10/31/magento-2-service-contract-patterns
+
