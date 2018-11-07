@@ -25,6 +25,11 @@ There are three necessary files to bootstrap a module:
 
 Only the first two are required to initiate a module.
 
+=== Plugins === 
+Plugins have limitations on their uses: 
+[https://devdocs.magento.com/guides/v2.0/extension-dev-guide/plugins.html#limitations Plugin Limitations]
+
+
 === Troubleshooting Modules ===
 Tips and tricks on how to troubleshoot modules when they just don't seem to work.
 
@@ -35,5 +40,5 @@ Tips and tricks on how to troubleshoot modules when they just don't seem to work
 
 = Deployment =
 == Database Tranformation ==
-* Driver (https://github.com/SwiftOtter/Driver)
-* Sonassi (https://www.sonassi.com/help/tools/cloning-magento-website-for-staging-dev-uat)
+* [https://github.com/SwiftOtter/Driver Driver]
+* [https://www.sonassi.com/help/tools/cloning-magento-website-for-staging-dev-uat Sonassi]
