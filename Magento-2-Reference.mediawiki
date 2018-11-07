@@ -24,10 +24,16 @@ There are three necessary files to bootstrap a module:
 * composer.json
 
 Only the first two are required to initiate a module.
+=== Blocks ===
+* Layout XML links blocks ('''/Blocks''') to templates
+
 
 === Plugins === 
 Plugins have limitations on their uses: 
 [https://devdocs.magento.com/guides/v2.0/extension-dev-guide/plugins.html#limitations Plugin Limitations]
+
+==== Facts ====
+* Only work on objects instantiated by the ObjectManager
 
 
 === Troubleshooting Modules ===
