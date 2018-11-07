@@ -1,3 +1,38 @@
+= Development =
+
+== Facts ==
+# Magento 2 is PSR-4 compliant (Magento 1?)
+# Magento 1 used the MAGE singleton to access classes.  Magento 2 uses [[dependency injection]] and [[service contracts]]
+
+== Modules ==
+Five areas of Magento development
+# adminhtml
+# frontend
+# base
+# webapi_rest or webapi_soap
+# cron
+
+=== Required Module Files ===
+There are three necessary files to bootstrap a module:
+
+* registration.php
+** Adds module (component) to static list of components in '''\Magento\Framework\Component\ComponentRegistrar'''
+* etc/module.xml
+** Specifies the setup version and the loading sequence of the module
+** List of modules is stored in ''app/etc/config.php''
+** Loading sequence is useful for [[events]], [[plugins]], [[preferences]], and [[layouts]]
+* composer.json
+
+Only the first two are required to initiate a module.
+
+=== Troubleshooting Modules ===
+Tips and tricks on how to troubleshoot modules when they just don't seem to work.
+
+==== Module is not enabled ====
+* Make sure the required files are present (see above)
+* Make sure module is enabled (bin/magento module:status)
+
+
 = Deployment =
 == Database Tranformation ==
 * Driver (https://github.com/SwiftOtter/Driver)
