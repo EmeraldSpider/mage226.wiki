@@ -3,18 +3,22 @@
 = Back End =
 
 * What is 'dependency injection'?
-**
+** A design pattern that lets object A declare dependencies to object B that supplies dependencies.
+** Dependencies declared by object A are usually class interfaces and object B provides concrete implementations for those interfaces.
+** Provides loose coupling of code.
 
 * What is the difference between "app/code" and "vendor" directories?
-** 
+** The "vendor" directory is for modules installed through the Composer dependency manager library
+*** Files here are considered "untouchable"
+** Modules you develop go into "app/code"
 
 = Database =
 
-* What is the definition of EAV (Entity Attribute Value)
-** 
+* What is the definition of [https://en.wikipedia.org/wiki/Entity%E2%80%93attribute%E2%80%93value_model EAV (Entity Attribute Value)]
+** It is a data model that allows extensibility of a database when properties of database entities can be nearly infinite in number.  It allows for complete customization of data stored in it vs. bolting on fields to records and loading data that may not be needed.
 
 * What happens when Magento indexes are run?
-** 
+** Due to the EAV database methodology Magento employs, for performance sake it needs to move data from EAV tables into a more normalized table (aka flat table) that contains all the latest data.  Without the existence of indexing and flat tables, Magento would be forced to do this data crunching at run time, seriously affecting performance.
 
 = Links =
 
