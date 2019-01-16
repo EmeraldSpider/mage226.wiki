@@ -8,6 +8,6 @@
 
 = Magento setup = 
 # Install composer 
-## <magento>/composer install
+## magento_dir> composer install
 # Upgrade composer
-## <magento>/composer upgrade
+## magento_dir> composer upgrade
