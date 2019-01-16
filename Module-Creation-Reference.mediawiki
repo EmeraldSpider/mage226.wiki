@@ -1,0 +1,21 @@
+= Creation =
+# Create <magento>/app/code/<NameSpace>/<Modulename>
+# Declare module
+## <Modulename>/etc/module.xml
+ <?xml version="1.0"?>
+ <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+     <module name="Magestore_HelloMagento" setup_version="1.0.0" />
+ </config>
+# Register Module
+## <Modulename>/etc/registration.php
+
+ <?php
+ \Magento\Framework\Component\ComponentRegistrar::register(
+     \Magento\Framework\Component\ComponentRegistrar::MODULE,
+     'Magestore_HelloMagento',
+     __DIR__
+ );
+
+= Install and Enable = 
+# <mageneto>/php bin/magento setup:upgrade
