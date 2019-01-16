@@ -1,0 +1,7 @@
+= Apache 2 setup (Mint) =
+* Download
+* Copy
+* Permissions
+* Setup Site (sites-available)
+** Rewrite mod
+** missing .htaccess file [https://magento.stackexchange.com/questions/89125/how-to-fix-magento-2-2-0-0-rc-admin-page-not-found-after-installation]
