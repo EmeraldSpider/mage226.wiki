@@ -1,0 +1,3 @@
+* 500 Error on page 
+** Clear var/cache/* and make sure it is writable.
+
