@@ -1,3 +1,8 @@
 * 500 Error on page 
 ** Clear var/cache/* and make sure it is writable.
 
+https://devdocs.magento.com/guides/v2.3/install-gde/prereq/file-system-perms.html
+
+https://mage2.pro/t/topic/307
+
+https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
