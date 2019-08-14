@@ -1,0 +1,1 @@
+* Change base URL - `php bin/magento setup:store-config:set --base-url="http://localhost:8080/"`
