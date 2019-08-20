@@ -6,3 +6,6 @@ https://devdocs.magento.com/guides/v2.3/install-gde/prereq/file-system-perms.htm
 https://mage2.pro/t/topic/307
 
 https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
+
+* CSS Not Loading
+** Ensure .htaccess file is in pub/static (https://github.com/magento/magento2/blob/2.3-develop/pub/static/.htaccess)
