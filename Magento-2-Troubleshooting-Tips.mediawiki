@@ -11,4 +11,4 @@ https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
 ** Ensure .htaccess file is in pub/static (https://github.com/magento/magento2/blob/2.3-develop/pub/static/.htaccess)
 
 * Reset M2 password
-** `UPDATE admin_user SET `password` = CONCAT(SHA2('xxxxxxxxNewPassword', 256), ':xxxxxxxx:1') WHERE `username` = 'admin';`
+<pre>UPDATE admin_user SET `password` = CONCAT(SHA2('xxxxxxxxNewPassword', 256), ':xxxxxxxx:1') WHERE `username` = 'admin';`</pre>
