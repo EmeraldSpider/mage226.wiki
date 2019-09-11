@@ -1,6 +1,9 @@
 * 500 Error on page 
 ** Clear var/cache/* and make sure it is writable.
 
+* New install, 404 on Admin page
+** Missing .htaccess file in the root <magento_dir>
+
 https://devdocs.magento.com/guides/v2.3/install-gde/prereq/file-system-perms.html
 
 https://mage2.pro/t/topic/307
