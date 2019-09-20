@@ -2,6 +2,7 @@
 ** Clear var/cache/* and make sure it is writable.
 
 * New install, 404 on Admin page
+** Check env.php file to make sure frontName is what you think.
 ** Missing .htaccess file in the root <magento_dir>
 
 https://devdocs.magento.com/guides/v2.3/install-gde/prereq/file-system-perms.html
