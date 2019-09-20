@@ -13,6 +13,9 @@ chmod u+x bin/magento
 ## Upgrade composer [[https://devdocs.magento.com/guides/v2.1/install-gde/prereq/connect-auth.html]]
 `php bin/magento setup:config:set --backend-frontname admin --db-host localhost --db-name sourpatch --db-user magento --db-password Testing0!`
 
+# Install command:
+<pre>php bin/magento setup:install --base-url=https://sourpatch.local --db-host=localhost --db-name=sourpatchkids --db-user=magento --db-password=Testing0! --admin-firstname=Magento --admin-lastname=User --admin-email=user@example.com --admin-user=admin --admin-password=admin123 --language=en_US --currency=USD --timezone=America/Chicago --use-rewrites=1
+</pre>
 == Trouble with Admin not showing up ==
 * Virtual Hosts
 ** Make sure this directive is in the host file:
