@@ -14,8 +14,5 @@ https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
 * CSS Not Loading
 ** Ensure .htaccess file is in pub/static (https://github.com/magento/magento2/blob/2.3-develop/pub/static/.htaccess)
 
-* Add Admin User CLI
-`php bin/magento admin:user:create --admin-user=admin --admin-password=admin123 --admin-email=webmaster@localhost.com --admin-firstname=admin --admin-lastname=admin`
-
 * Reset M2 password
 <pre>UPDATE admin_user SET `password` = CONCAT(SHA2('xxxxxxxxNewPassword', 256), ':xxxxxxxx:1') WHERE `username` = 'admin';`</pre>
