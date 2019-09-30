@@ -7,8 +7,30 @@
 ** Rewrite mod
 ** missing .htaccess file [https://magento.stackexchange.com/questions/89125/how-to-fix-magento-2-2-0-0-rc-admin-page-not-found-after-installation]
 
-= Magento setup = 
-# Install composer 
+= Magento setup (via Composer) = 
+# Install with Composer 
 ## magento_dir> composer install
-# Upgrade composer
-## magento_dir> composer upgrade
+# Create Config settings
+## 
+<pre>php bin/magento setup:config:set --backend-frontname admin --db-host localhost --db-name sourpatch --db-user magento --db-password Testing0!</pre>
+# Install Magento 2
+##
+<pre>php bin/magento setup:install --base-url=http://sourpatch.local --db-host=localhost --db-name=sourpatchkids --db-user=magento --db-password=Testing0! --admin-firstname=Magento --admin-lastname=User --admin-email=user@example.com --admin-user=admin --admin-password=admin123 --language=en_US --currency=USD --timezone=America/Chicago --use-rewrites=1
+</pre>
+# Create Admin User
+## 
+<pre>
+php bin/magento admin:user:create --admin-user=admin --admin-password=admin123 --admin-email=webmaster@localhost.com --admin-firstname=admin --admin-lastname=admin
+</pre>
+# Run directory permissions
+## 
+<pre>
+sudo find var vendor pub/static pub/media app/etc -type f -exec chmod u+w {} +
+sudo find var vendor pub/static pub/media app/etc -type d -exec chmod u+w {} +
+sudo chmod u+x bin/magento
+</pre>
+# Upgrade and Compile
+## <pre>php bin/magento setup:upgrade; php bin/magento setup:di:compile</pre>
+# Clear Cache
+## <pre>php bin/magento c:f; php bin/magento c:c;</pre>
+
