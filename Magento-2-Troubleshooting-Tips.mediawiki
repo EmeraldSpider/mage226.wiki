@@ -16,3 +16,7 @@ https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
 
 * Reset M2 password
 <pre>UPDATE admin_user SET `password` = CONCAT(SHA2('xxxxxxxxNewPassword', 256), ':xxxxxxxx:1') WHERE `username` = 'admin';`</pre>
+
+* Error running "setup:upgrade"
+* <pre>Path <blank> cannot be used with directory <blank2></pre>
+* Means permissions are messed up.  re-chown your files and folders and things should work fine.
