@@ -9,7 +9,13 @@
 
 = Magento setup (via Composer) = 
 # Install with Composer 
-## magento_dir> composer install
+## If `composer.json` and `composer.lock` files exist
+### magento_dir> composer install
+## Directly from repo
+### 
+<pre>
+ composer create-project --repository=https://repo.magento.com/ magento/project-community-edition <install-directory-name>
+</pre>
 # Create Config settings
 ## 
 <pre>php bin/magento setup:config:set --backend-frontname admin --db-host localhost --db-name sourpatch --db-user magento --db-password Testing0!</pre>
