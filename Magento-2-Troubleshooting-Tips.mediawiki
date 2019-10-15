@@ -16,6 +16,13 @@ https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
 ** Change memory_limit in php.ini file
 
 * CSS Not Loading
+** Ensure the following is in your .conf file
+<pre>    <Directory /usr/local/var/www/spk/web>
+        Options Indexes FollowSymLinks
+        Require all granted
+        AllowOverride All
+    </Directory>
+</pre>
 ** Ensure .htaccess file is in pub/static (https://github.com/magento/magento2/blob/2.3-develop/pub/static/.htaccess)
 
 * Reset M2 password
