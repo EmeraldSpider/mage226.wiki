@@ -11,6 +11,10 @@ https://mage2.pro/t/topic/307
 
 https://www.mageplaza.com/kb/how-to-configure-sitemap-magento-2.html
 
+* PHP 'Allowed Memory exhausted' Error
+** use -dmemory_limit=5G switch on php: php -dmemory_limit=5G bin/magento
+** Change memory_limit in php.ini file
+
 * CSS Not Loading
 ** Ensure .htaccess file is in pub/static (https://github.com/magento/magento2/blob/2.3-develop/pub/static/.htaccess)
 
