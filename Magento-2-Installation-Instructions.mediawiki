@@ -7,6 +7,9 @@
 ** Rewrite mod
 ** missing .htaccess file [https://magento.stackexchange.com/questions/89125/how-to-fix-magento-2-2-0-0-rc-admin-page-not-found-after-installation]
 
+= Set File Permissions = 
+https://devdocs.magento.com/guides/v2.3/install-gde/prereq/file-system-perms.html#perms-private
+
 = Magento setup (via Composer) = 
 # Install with Composer 
 ## If `composer.json` and `composer.lock` files exist
